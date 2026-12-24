@@ -1,0 +1,95 @@
+<div align="center">
+
+# 🦖 DW4 Nativo
+
+**Digimon World 4 (PS2) rodando como programa nativo do Windows, em português, com texturas HD, controles de PC e online para até 4 amigos.**
+
+![Status](https://img.shields.io/badge/status-jogável-3ddc97) ![Plataforma](https://img.shields.io/badge/Windows-nativo-0078D6?logo=windows&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Idioma](https://img.shields.io/badge/idioma-PT--BR-009c3b) ![Jogadores](https://img.shields.io/badge/jogadores-até%204-6c4cff)
+
+*Vitrine de um projeto pessoal de fã. Este repositório não tem código-fonte nem arquivos do jogo.*
+
+</div>
+
+---
+
+## A ideia
+
+Digimon World 4 foi um jogo que marcou minha infância, mas na época eu jogava sem entender o inglês. Este projeto pega a minha cópia do disco de PS2 e transforma em um jogo de PC de verdade: abre por um ícone na área de trabalho, roda em tela cheia e widescreen, fala português e dá para jogar com os amigos pela internet.
+
+Não é um emulador comum. O código do processador principal do PS2 é **recompilado estaticamente** de MIPS para C++ e compilado como um `.exe` do Windows; só o resto do console é emulado.
+
+## O que já funciona
+
+| | Recurso | Detalhe |
+|---|---|---|
+| 🖥️ | **Executável nativo** | O jogo roda como `DW4.exe`, sem PCSX2. Sessões de teste de mais de 15 minutos sem travar |
+| 🇧🇷 | **Português do Brasil** | Versão do disco com os textos traduzidos |
+| 📐 | **Widescreen e alta resolução** | Tela 16:9 e resolução interna ajustável até cerca de 1920x1344 (3x o original) |
+| 🎨 | **Pacote de texturas HD** | 1.699 texturas substituídas, carregadas por cima das originais (dá para desligar com uma linha) |
+| 🎮 | **Controles de PC** | WASD, mouse para atacar, defender e girar a câmera, teclas trocáveis dentro do jogo (F1 > Change Keys) e menu rápido |
+| ⚔️ | **Golpes em uma tecla** | Golpe giratório e investida, que no controle exigem combinação, ganharam atalho próprio |
+| 👥 | **Cooperativo local até 4** | Jogador 1 no teclado e os outros em controles, ou todos em controles |
+| 🌐 | **Online até 4** | Um cria a sala e os amigos entram pelo endereço dele (funciona com Radmin VPN ou Tailscale, sem abrir porta no roteador) |
+| 📦 | **Instalador e ícone** | Instala com um clique e cria atalho na área de trabalho |
+| 🔄 | **Atualização automática** | Baixa só a diferença do executável (patch binário) e confere cada arquivo por SHA-256 antes de aplicar |
+| 📖 | **Guia de evoluções** | Página com as digivoluções para consultar durante o jogo |
+
+## Como é montado
+
+```mermaid
+flowchart LR
+    A[Disco de PS2<br/>cópia pessoal] --> B[Extração e patches<br/>tradução + widescreen]
+    B --> C[Recompilação estática<br/>MIPS R5900 → C++]
+    C --> D[Runtime nativo<br/>vídeo, áudio, entrada]
+    D --> E[DW4.exe]
+    T[Texturas HD] --> D
+    N[Netplay<br/>até 4 jogadores] --> D
+    K[Controles de PC<br/>teclado e mouse] --> D
+    E --> I[Instalador + atualizador<br/>patches por SHA-256]
+```
+
+**Base:** [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), de exoteric33, que transforma um disco de PS2 em programa nativo por recompilação estática.
+
+**O que mudei na base** (18 arquivos):
+
+- **Rede:** módulo de netplay novo, com sala, entrada de jogadores e sincronização para até 4.
+- **Entrada:** mapa de teclas pensado para o DW4, câmera no mouse, golpes em atalho e suporte a multitap (vários controles).
+- **Interface:** menu rápido (F1) com troca de teclas e cartão de controles.
+- **Vídeo:** ajustes no renderizador do GS para escala interna e carregamento de texturas HD.
+- **Janela:** tela cheia, widescreen e escolha de modo de entrada.
+
+## Próximos passos
+
+Na ordem em que pretendo fazer:
+
+- [ ] Minimapa e bestiário dentro do jogo
+- [ ] Boss rush e arena por ondas, em modo separado
+- [ ] Desafio do dia para o grupo de amigos
+- [ ] Cores novas para Digimon e armas, por raridade
+- [ ] Companheiro controlado pelo jogo para quem joga sozinho
+- [ ] Sala sempre aberta: os amigos entram e saem no meio da partida, cada um com o seu personagem salvo
+- [ ] Sistema de drops com prêmio por desafio, sem deixar o jogo fácil
+
+## Pesquisa
+
+Antes de começar, fiz um levantamento técnico do que já existe para o DW4: descompilação, ports de GameCube e Xbox, ferramentas de textura, editor de save, mapas de dados e uma fase secreta de desenvolvedor. Alguns projetos que ajudaram a entender o jogo:
+
+- [DW4_Decomp](https://github.com/crashbashash/DW4_Decomp): descompilação da versão de PS2
+- [DW4_PC](https://github.com/Dekirai/DW4_PC): port da versão de GameCube, com online
+- [dw4-mods](https://github.com/Namek025/dw4-mods): ferramentas de textura e scripts
+- [DigiAtlas](https://github.com/crashbashash/DigiAtlas): mapas, drops e status lidos do disco
+- [DW4orge](https://github.com/crashbashash/DW4orge): editor de save
+
+## Por que o código não está aqui
+
+É um projeto pessoal, para jogar com os amigos. O código gerado pela recompilação vem do próprio jogo, e o jogo não é meu para distribuir. Esta página existe para mostrar o que foi feito e como.
+
+---
+
+> **Aviso:** projeto de fã, sem fins lucrativos e sem ligação com a Bandai Namco ou a Toei Animation. *Digimon* e *Digimon World 4* são marcas de seus donos. Este repositório não contém ISO, executável, código gerado a partir do jogo nem qualquer arquivo dele. Para jogar seria preciso ter a sua própria cópia original do jogo.
+
+<div align="center">
+
+Feito por [Wellington Ferreira](https://github.com/wellogtonf9-prog) · [Instagram](https://www.instagram.com/wellingtonf8/)
+
+</div>
