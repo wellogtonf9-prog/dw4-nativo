@@ -33,6 +33,29 @@ Não é um emulador comum. O código do processador principal do PS2 é **recomp
 | 📦 | **Instalador e ícone** | Instala com um clique e cria atalho na área de trabalho |
 | 🔄 | **Atualização automática** | Baixa só a diferença do executável (patch binário) e confere cada arquivo por SHA-256 antes de aplicar |
 | 📖 | **Guia de evoluções** | Página com as digivoluções para consultar durante o jogo |
+| 🗺️ | **Minimapa e bestiário** | Mapa no canto da tela e registro dos inimigos já encontrados |
+| 🧾 | **Ficha, diário e conquistas** | Atributos, perícias, afinidade, objetivo da história, missões e 27 conquistas |
+| 🤝 | **Companheiro** | O computador joga com o segundo jogador para quem está sozinho |
+| 🔐 | **Contas com aprovação** | Cada amigo tem login próprio, o dono aprova e escolhe o que liberar para cada um |
+
+## Evoluções no meio da luta
+
+Nos modos de desafio (boss rush, arena por ondas e desafio do dia) o Digimon evolui na hora, sem tela de carregamento, seguindo as linhas do anime:
+
+| Inicial | Linha |
+|---|---|
+| **Agumon** | Greymon → MetalGreymon → WarGreymon |
+| **Gabumon** 🆕 | Garurumon → WereGarurumon → MetalGarurumon |
+| **Veemon** | ExVeemon → Paildramon → Imperialdramon FM → PM |
+| **Guilmon** | Growlmon → WarGrowlmon → Gallantmon Crimson |
+| **Dorumon** | Dorugamon → DoruGreymon → Alphamon |
+
+- **Nada vem de graça:** cada etapa pede nível, vitórias, chefe ou missão, e uma barra que só enche lutando.
+- **Golpes próprios:** três por evolução, tirados do anime, como Terra Force, Fox Fire e Desperado Blaster.
+- **Armas e afinidade:** os humanoides seguram a arma equipada, os de quatro patas lutam com o corpo, e cada um rende mais com a sua arma preferida.
+- **Gabumon jogável:** quinto inicial na tela de escolha, que no jogo original só tem quatro.
+
+A história principal continua com o ritmo e a dificuldade originais.
 
 ## Como é montado
 
@@ -50,11 +73,12 @@ flowchart LR
 
 **Base:** [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), de exoteric33, que transforma um disco de PS2 em programa nativo por recompilação estática.
 
-**O que mudei na base** (18 arquivos):
+**O que mudei na base**:
 
 - **Rede:** módulo de netplay novo, com sala, entrada de jogadores e sincronização para até 4.
 - **Entrada:** mapa de teclas pensado para o DW4, câmera no mouse, golpes em atalho e suporte a multitap (vários controles).
-- **Interface:** menu rápido (F1) com troca de teclas e cartão de controles.
+- **Interface:** menu rápido (F1) com troca de teclas e cartão de controles, minimapa, barra de técnicas, ficha e bestiário.
+- **Regras novas:** desafios, evolução na luta, golpes, afinidade e companheiro, chamando as funções do próprio jogo.
 - **Vídeo:** ajustes no renderizador do GS para escala interna e carregamento de texturas HD.
 - **Janela:** tela cheia, widescreen e escolha de modo de entrada.
 
@@ -62,13 +86,13 @@ flowchart LR
 
 Na ordem em que pretendo fazer:
 
-- [ ] Minimapa e bestiário dentro do jogo
-- [ ] Boss rush e arena por ondas, em modo separado
-- [ ] Desafio do dia para o grupo de amigos
-- [ ] Cores novas para Digimon e armas, por raridade
-- [ ] Companheiro controlado pelo jogo para quem joga sozinho
-- [ ] Sala sempre aberta: os amigos entram e saem no meio da partida, cada um com o seu personagem salvo
-- [ ] Sistema de drops com prêmio por desafio, sem deixar o jogo fácil
+- [ ] Seis linhas novas: Terriermon, Renamon, Impmon, Patamon, Palmon e Tentomon
+- [ ] Bestiário com onde cada inimigo aparece e o que solta
+- [ ] Barra de carga do ataque e melhor tempo por chefe
+- [ ] Comparar armas antes de equipar, com prévia em 3D
+- [ ] Nivelar amigos de níveis diferentes no online
+- [ ] Sala sempre aberta: entrar e sair no meio da partida
+- [ ] Vídeo de apresentação
 
 ## Pesquisa
 
@@ -86,7 +110,7 @@ Antes de começar, fiz um levantamento técnico do que já existe para o DW4: de
 
 ---
 
-> **Aviso:** projeto de fã, sem fins lucrativos e sem ligação com a Bandai Namco ou a Toei Animation. *Digimon* e *Digimon World 4* são marcas de seus donos. Este repositório não contém ISO, executável, código gerado a partir do jogo nem qualquer arquivo dele. Para jogar seria preciso ter a sua própria cópia original do jogo.
+> **Aviso:** projeto de fã, sem fins lucrativos e sem ligação com a Bandai Namco ou a Toei Animation. *Digimon* e *Digimon World 4* são marcas de seus donos. Este repositório não contém ISO, executável, código gerado a partir do jogo nem qualquer arquivo dele ou de outros jogos. Para jogar seria preciso ter a sua própria cópia original do jogo.
 
 <div align="center">
 
