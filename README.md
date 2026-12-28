@@ -36,6 +36,7 @@ Não é um emulador comum. O código do processador principal do PS2 é **recomp
 | 🌱 | **Primeiros passos** 🆕 | Dicas curtas que somem quando o jogador faz o que elas pedem, lembretes de teclas e uma tela "Como jogar" (H) para teclado e controle |
 | 🧭 | **Seta do objetivo** 🆕 | O minimapa aponta a saída que leva à próxima missão da história |
 | ✨ | **Visual único** 🆕 | Mesma letra, painéis e ícones no jogo, nos menus e na janela de abertura |
+| 💾 | **Espaços para salvar** 🆕 | Seis espaços com foto, nível, fase e hora, e três salvamentos automáticos |
 | 🗺️ | **Minimapa e bestiário** | Mapa no canto da tela e registro dos inimigos já encontrados |
 | 🧾 | **Ficha, diário e conquistas** | Atributos, perícias, afinidade, objetivo da história, missões e 27 conquistas |
 | 🤝 | **Companheiro** | O computador joga com o segundo jogador para quem está sozinho |
