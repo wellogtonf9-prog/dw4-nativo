@@ -48,15 +48,23 @@ Nos modos de desafio (boss rush, arena por ondas e desafio do dia) o Digimon evo
 | Inicial | Linha |
 |---|---|
 | **Agumon** | Greymon → MetalGreymon → WarGreymon |
-| **Gabumon** 🆕 | Garurumon → WereGarurumon → MetalGarurumon |
+| **Gabumon** | Garurumon → WereGarurumon → MetalGarurumon |
 | **Veemon** | ExVeemon → Paildramon → Imperialdramon FM → PM |
 | **Guilmon** | Growlmon → WarGrowlmon → Gallantmon Crimson |
 | **Dorumon** | Dorugamon → DoruGreymon → Alphamon |
+| **Terriermon** 🆕 | Gargomon → Rapidmon → MegaGargomon |
+| **Renamon** 🆕 | Kyubimon → Taomon → Sakuyamon |
+| **Impmon** 🆕 🔒 | Beelzemon → Beelzemon Blast Mode |
+| **Patamon** 🆕 🔒 | Angemon → MagnaAngemon → Seraphimon |
+| **Palmon** 🆕 🔒 | Togemon → Lillymon → Rosemon |
+| **Tentomon** 🆕 🔒 | Kabuterimon → MegaKabuterimon → HerculesKabuterimon |
+
+🔒 libera cumprindo uma missão da história.
 
 - **Nada vem de graça:** cada etapa pede nível, vitórias, chefe ou missão, e uma barra que só enche lutando.
 - **Golpes próprios:** três por evolução, tirados do anime, como Terra Force, Fox Fire e Desperado Blaster.
-- **Armas e afinidade:** os humanoides seguram a arma equipada, os de quatro patas lutam com o corpo, e cada um rende mais com a sua arma preferida.
-- **Gabumon jogável:** quinto inicial na tela de escolha, que no jogo original só tem quatro.
+- **Armas e afinidade:** os humanoides seguram a arma equipada, quem não tem como segurar luta com o corpo, e cada um rende mais com a sua arma preferida.
+- **Onze iniciais:** a tela de escolha do jogo original só tem quatro. Os sete novos pedem o Digimon Story Cyber Sleuth instalado no mesmo PC.
 
 A história principal continua com o ritmo e a dificuldade originais.
 
@@ -89,8 +97,7 @@ flowchart LR
 
 Na ordem em que pretendo fazer:
 
-- [ ] Dois iniciais novos: Terriermon e Renamon
-- [ ] Quatro para liberar em missões: Impmon, Patamon, Palmon e Tentomon
+- [ ] Iniciais novos também no online
 - [ ] Bestiário com onde cada inimigo aparece e o que solta
 - [ ] Barra de carga do ataque e melhor tempo por chefe
 - [ ] Comparar armas antes de equipar, com prévia em 3D
