@@ -33,6 +33,9 @@ Não é um emulador comum. O código do processador principal do PS2 é **recomp
 | 📦 | **Instalador e ícone** | Instala com um clique e cria atalho na área de trabalho |
 | 🔄 | **Atualização automática** | Baixa só a diferença do executável (patch binário) e confere cada arquivo por SHA-256 antes de aplicar |
 | 📖 | **Guia de evoluções** | Página com as digivoluções para consultar durante o jogo |
+| 🌱 | **Primeiros passos** 🆕 | Dicas curtas que somem quando o jogador faz o que elas pedem, lembretes de teclas e uma tela "Como jogar" (H) para teclado e controle |
+| 🧭 | **Seta do objetivo** 🆕 | O minimapa aponta a saída que leva à próxima missão da história |
+| ✨ | **Visual único** 🆕 | Mesma letra, painéis e ícones no jogo, nos menus e na janela de abertura |
 | 🗺️ | **Minimapa e bestiário** | Mapa no canto da tela e registro dos inimigos já encontrados |
 | 🧾 | **Ficha, diário e conquistas** | Atributos, perícias, afinidade, objetivo da história, missões e 27 conquistas |
 | 🤝 | **Companheiro** | O computador joga com o segundo jogador para quem está sozinho |
@@ -77,7 +80,7 @@ flowchart LR
 
 - **Rede:** módulo de netplay novo, com sala, entrada de jogadores e sincronização para até 4.
 - **Entrada:** mapa de teclas pensado para o DW4, câmera no mouse, golpes em atalho e suporte a multitap (vários controles).
-- **Interface:** menu rápido (F1) com troca de teclas e cartão de controles, minimapa, barra de técnicas, ficha e bestiário.
+- **Interface:** menu rápido (F1) com troca de teclas e cartão de controles, tela de ajuda, dicas, minimapa com objetivo, barra de técnicas, ficha e bestiário.
 - **Regras novas:** desafios, evolução na luta, golpes, afinidade e companheiro, chamando as funções do próprio jogo.
 - **Vídeo:** ajustes no renderizador do GS para escala interna e carregamento de texturas HD.
 - **Janela:** tela cheia, widescreen e escolha de modo de entrada.
@@ -86,7 +89,8 @@ flowchart LR
 
 Na ordem em que pretendo fazer:
 
-- [ ] Seis linhas novas: Terriermon, Renamon, Impmon, Patamon, Palmon e Tentomon
+- [ ] Dois iniciais novos: Terriermon e Renamon
+- [ ] Quatro para liberar em missões: Impmon, Patamon, Palmon e Tentomon
 - [ ] Bestiário com onde cada inimigo aparece e o que solta
 - [ ] Barra de carga do ataque e melhor tempo por chefe
 - [ ] Comparar armas antes de equipar, com prévia em 3D
