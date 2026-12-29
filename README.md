@@ -51,7 +51,7 @@ Nos modos de desafio (boss rush, arena por ondas e desafio do dia) o Digimon evo
 | **Agumon** | Greymon → MetalGreymon → WarGreymon |
 | **Gabumon** | Garurumon → WereGarurumon → MetalGarurumon |
 | **Veemon** | ExVeemon → Paildramon → Imperialdramon FM → PM |
-| **Guilmon** | Growlmon → WarGrowlmon → Gallantmon Crimson |
+| **Guilmon** | Growlmon → WarGrowlmon → Gallantmon → Crimson Mode |
 | **Dorumon** | Dorugamon → DoruGreymon → Alphamon |
 | **Terriermon** 🆕 | Gargomon → Rapidmon → MegaGargomon |
 | **Renamon** 🆕 | Kyubimon → Taomon → Sakuyamon |
@@ -59,13 +59,18 @@ Nos modos de desafio (boss rush, arena por ondas e desafio do dia) o Digimon evo
 | **Patamon** 🆕 🔒 | Angemon → MagnaAngemon → Seraphimon |
 | **Palmon** 🆕 🔒 | Togemon → Lillymon → Rosemon |
 | **Tentomon** 🆕 🔒 | Kabuterimon → MegaKabuterimon → HerculesKabuterimon |
+| **Salamon** 🆕 🔒 | Gatomon → Angewomon → Ophanimon |
+| **Gaomon** 🆕 🔒 | Gaogamon → MachGaogamon → MirageGaogamon |
+| **Lopmon** 🆕 🔒 | Turuiemon → Antylamon → Cherubimon |
+| **Monodramon** 🆕 🔒 | Strikedramon → Cyberdramon → Justimon |
 
 🔒 libera cumprindo uma missão da história.
 
 - **Nada vem de graça:** cada etapa pede nível, vitórias, chefe ou missão, e uma barra que só enche lutando.
 - **Golpes próprios:** três por evolução, tirados do anime, como Terra Force, Fox Fire e Desperado Blaster.
 - **Armas e afinidade:** os humanoides seguram a arma equipada, quem não tem como segurar luta com o corpo, e cada um rende mais com a sua arma preferida.
-- **Onze iniciais:** a tela de escolha do jogo original só tem quatro. Os sete novos pedem o Digimon Story Cyber Sleuth instalado no mesmo PC.
+- **Cena de evolução:** clarão, som e o nome da nova forma em até um segundo e meio, sem parar a luta.
+- **Quinze iniciais:** a tela de escolha do jogo original só tem quatro. Os onze novos pedem o Digimon Story Cyber Sleuth instalado no mesmo PC.
 
 A história principal continua com o ritmo e a dificuldade originais.
 
